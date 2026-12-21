@@ -201,6 +201,7 @@
 | Indepth-GENAI | [Repository](https://github.com/sunnysavita10/Indepth-GENAI) |
 | CampusX Courses | [Repository](https://github.com/Yash-Kavaiya/CampusX-courses) |
 | Building LLM Applications | [Repository](https://github.com/PacktPublishing/Building-LLM-Powered-Applications) |
+| Chinese hands-on guide for building and testing a branded AI media workspace | [Guide](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) |
 
 ## 🌟 7 Essential GitHub Repositories for GenAI
 
